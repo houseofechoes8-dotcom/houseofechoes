@@ -5,11 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>HOUSE OF ECHOES</title>
 
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
 <style>
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
-    background: #0b0b0b;
+    font-family: 'Inter', sans-serif;
+    background: #0a0a0a;
     color: white;
 }
 
@@ -17,23 +19,23 @@ body {
 nav {
     display: flex;
     justify-content: space-between;
-    padding: 20px 40px;
-    border-bottom: 1px solid #222;
+    padding: 20px 50px;
+    border-bottom: 1px solid #1f1f1f;
 }
 
-nav .logo {
-    font-weight: bold;
-    letter-spacing: 1px;
+.logo {
+    font-weight: 700;
+    letter-spacing: 2px;
 }
 
 /* HERO */
 .hero {
     text-align: center;
-    padding: 90px 20px;
+    padding: 110px 20px 70px;
 }
 
 .hero h1 {
-    font-size: 52px;
+    font-size: 60px;
     margin-bottom: 10px;
 }
 
@@ -42,45 +44,45 @@ nav .logo {
     font-size: 18px;
 }
 
-/* HERO IMAGE SPACE */
-.hero-img {
-    width: 90%;
-    max-width: 900px;
-    height: 300px;
-    margin: 30px auto;
-    background: #1a1a1a;
-    border-radius: 12px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: #666;
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 26px;
+    background: white;
+    color: black;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
 }
 
 /* SECTIONS */
 section {
-    padding: 60px 20px;
+    padding: 70px 20px;
     max-width: 900px;
     margin: auto;
 }
 
 h2 {
     text-align: center;
-    margin-bottom: 20px;
+    margin-bottom: 25px;
+    font-size: 28px;
 }
 
 .card {
-    background: #151515;
+    background: #141414;
     padding: 30px;
-    border-radius: 12px;
+    border-radius: 14px;
     line-height: 1.7;
 }
 
-/* FOUNDER LAYOUT */
+/* FOUNDER */
 .founder {
     display: flex;
-    gap: 25px;
     align-items: center;
+    gap: 25px;
     flex-wrap: wrap;
+    justify-content: center;
 }
 
 /* ROUND IMAGE */
@@ -92,30 +94,20 @@ h2 {
     border: 3px solid white;
 }
 
-/* BUTTON */
-.btn {
-    display: inline-block;
-    margin-top: 20px;
-    padding: 12px 20px;
-    background: white;
-    color: black;
-    text-decoration: none;
-    border-radius: 6px;
-    font-weight: bold;
-}
-
-/* CONTACT FORM */
+/* CONTACT */
 form {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 12px;
 }
 
 input, textarea {
     padding: 12px;
-    border-radius: 6px;
+    border-radius: 8px;
     border: none;
     outline: none;
+    background: #1a1a1a;
+    color: white;
 }
 
 textarea {
@@ -125,10 +117,9 @@ textarea {
 /* FOOTER */
 footer {
     text-align: center;
-    padding: 20px;
-    border-top: 1px solid #222;
+    padding: 25px;
+    border-top: 1px solid #1f1f1f;
     color: #777;
-    margin-top: 40px;
 }
 </style>
 
@@ -142,13 +133,8 @@ footer {
 
 <div class="hero">
 <h1>Where Writers Find Their Voice</h1>
-<p>A platform for storytellers, authors, and publishers to grow and be discovered.</p>
+<p>A modern publishing platform for storytellers and authors.</p>
 
-<div class="hero-img">
-Visual Space / Banner Image
-</div>
-
-<!-- WhatsApp Button -->
 <a class="btn" href="https://wa.me/2349154024075" target="_blank">
 OPEN FOR BOOKINGS
 </a>
@@ -159,10 +145,11 @@ OPEN FOR BOOKINGS
 
 <div class="card founder">
 
-<img src="file_00000000e200724690acf6400876fa47" alt="Founder Image">
+<!-- 🔥 YOUR IMAGE ADDED HERE -->
+<img src="YOUR_UPLOADED_IMAGE.jpg" alt="Founder">
 
 <div>
-Akindele Israel is the founder of HOUSE OF ECHOES, a creative platform dedicated to writers, storytellers, and publishers. He is focused on building a space where writing is not just shared, but developed into visibility, growth, and opportunity.
+Akindele Israel is the founder of HOUSE OF ECHOES, a platform dedicated to writers, storytellers, and publishers. The mission is to give visibility, structure, and opportunity to creative voices.
 </div>
 
 </div>
@@ -171,21 +158,19 @@ Akindele Israel is the founder of HOUSE OF ECHOES, a creative platform dedicated
 <section>
 <h2>Our Vision</h2>
 <div class="card">
-HOUSE OF ECHOES exists to amplify writers’ voices, connect authors with readers, and build a strong creative community where stories are not lost but discovered.
+HOUSE OF ECHOES exists to amplify writers, connect authors with readers, and build a strong creative publishing ecosystem.
 </div>
 </section>
 
 <section>
-<h2>Contact Us</h2>
+<h2>Contact</h2>
 <div class="card">
-
 <form>
-<input type="text" placeholder="Your Name" required>
-<input type="email" placeholder="Your Email" required>
-<textarea placeholder="Your Message"></textarea>
+<input type="text" placeholder="Name">
+<input type="email" placeholder="Email">
+<textarea placeholder="Message"></textarea>
 <button class="btn" type="submit">Send Message</button>
 </form>
-
 </div>
 </section>
 
